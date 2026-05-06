@@ -1,0 +1,29 @@
+# Example benchmark configuration
+# Docs: https://github.com/XidaoApi/llm-api-bench
+
+providers:
+  - name: xidao-gateway
+    base_url: https://global.xidao.online/v1
+    api_key: ${XIDAO_API_KEY}
+    models:
+      - gpt-5.5
+      - claude-sonnet-4-6
+      - deepseek-v3
+      - gemini-2.5-flash
+
+benchmarks:
+  - name: quick-latency
+    type: latency
+    concurrent_requests: [1, 5]
+    prompt: "What is the capital of France? One word answer."
+    iterations: 3
+
+  - name: cost-comparison
+    type: cost
+    prompt_tokens: 1000
+    completion_tokens: 500
+    models: [all]
+
+output:
+  format: [json, html]
+  path: ./results
