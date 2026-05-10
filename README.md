@@ -1,5 +1,10 @@
 # llm-api-bench
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Stars](https://img.shields.io/github/stars/XidaoApi/llm-api-bench?style=social)
+![Last Commit](https://img.shields.io/github/last-commit/XidaoApi/llm-api-bench)
+[![Release](https://img.shields.io/github/v/release/XidaoApi/llm-api-bench)](https://github.com/XidaoApi/llm-api-bench/releases)
+
 Benchmark LLM API providers on **latency**, **throughput**, **cost**, and **quality** — with a single YAML config.
 
 Compare OpenAI, Anthropic, Google, DeepSeek, Mistral, and any OpenAI-compatible endpoint (e.g. [XiDao Gateway](https://global.xidao.online/)) side by side.
